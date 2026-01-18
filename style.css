@@ -1,0 +1,126 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #1A0B2E;
+    font-family: "Inter", sans-serif;
+    color: white;
+}
+
+/* Sheard code start */
+:root {
+    --logo-color: linear-gradient(rgba(145, 0, 248, 1), rgba(251, 9, 180, 1), rgba(247, 233, 63, 1));
+    --button-bg: linear-gradient(47.64deg, rgba(247, 233, 63, 1), rgba(251, 9, 180, 1), rgba(145, 0, 248, 1));
+}
+
+.margin {
+    margin: 1.87em 6.25em;
+}
+
+/* Sheard code end */
+/* navigation bar code start */
+.nav-container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.logo h1 {
+    color: white;
+    letter-spacing: 2px;
+    cursor: pointer;
+}
+
+.logo h1 span {
+    background: var(--logo-color);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.manu-bar ul {
+    display: flex;
+    align-items: center;
+}
+
+.manu-bar ul li a {
+    text-decoration: none;
+    color: white;
+}
+
+.manu-bar ul li {
+    list-style: none;
+    font-size: 16px;
+    font-weight: 500;
+    margin-left: 32px;
+}
+
+.manu-bar ul li:hover {
+    background: var(--button-bg);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.btn button {
+    outline: none;
+    border: none;
+    background: var(--button-bg);
+    padding: 12px 16px;
+    color: white;
+    font-size: 16px;
+    font-weight: 500;
+    border-radius: 50px;
+    cursor: pointer;
+    display: block;
+}
+
+.hamebarger {
+    display: none;
+    cursor: pointer;
+}
+
+hr {
+    border: 1px solid #412567;
+}
+
+/* navigation bar code end */
+@media (max-width: 576px) {
+
+    /* navigation bar code start */
+    .hamebarger {
+        display: block;
+    }
+
+    .nav-container,
+    .about-container {
+        margin-left: 1.25em;
+        margin-right: 1.25em;
+    }
+
+    .btn button {
+        display: none;
+    }
+
+    .manu-bar {
+        display: none;
+    }
+
+    /* navigation bar code end  */
+
+}
+
+/* Medium devices (576px – 992px) */
+@media (min-width: 577px) and (max-width: 992px) {
+
+    /* navigation bar code start  */
+    .manu-bar {
+        display: none;
+    }
+
+    /* navigation bar code end  */
+}
+
+/* Large devices (> 992px) */
+@media (min-width: 993px) {}
