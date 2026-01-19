@@ -16,8 +16,19 @@ body {
     --button-bg: linear-gradient(47.64deg, rgba(247, 233, 63, 1), rgba(251, 9, 180, 1), rgba(145, 0, 248, 1));
 }
 
-.margin {
+.margin,
+.about-container {
     margin: 1.87em 6.25em;
+}
+
+.card-container,
+.host {
+    margin-left: 6.25em;
+    margin-right: 6.25em;
+}
+
+hr {
+    border: 1px solid #412567;
 }
 
 /* Sheard code end */
@@ -81,11 +92,189 @@ body {
     cursor: pointer;
 }
 
-hr {
-    border: 1px solid #412567;
-}
 
 /* navigation bar code end */
+
+/* Feature section code start */
+.heading h1 {
+    font-size: 48px;
+    text-align: center;
+    margin: 120px 0px 40px;
+}
+
+
+.card-container {
+    display: grid;
+    grid-template-columns: repeat(3, 380px);
+    align-items: center;
+    justify-items: center;
+    justify-content: center;
+    gap: 30px;
+}
+
+.card {
+    /* max-width: 380px; */
+    background-color: #250D44;
+    border-radius: 24px;
+
+}
+
+.card iframe {
+    border-radius: 24px 24px 0px 0px;
+}
+
+.card-text {
+    padding: 24px;
+}
+
+.card-text h6 {
+    font-size: 24px;
+    font-weight: bolder;
+    margin-bottom: 12px;
+}
+
+.card-text p {
+    font-size: 16px;
+    line-height: 24px;
+    color: #ffffff60;
+    margin-bottom: 12px;
+}
+
+.time {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.time span {
+    font-size: 16px;
+    color: #00FF88;
+    font-weight: 600;
+}
+
+/*  */
+
+.host {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.host .host-card {
+    background-color: #250D44;
+    display: flex;
+    gap: 24px;
+    padding: 40px;
+    align-items: center;
+    border-radius: 40px;
+    margin-bottom: 120px;
+}
+
+.host-img {
+    max-width: 200px;
+    max-height: 200px;
+}
+
+.host-text h3 {
+    font-size: 32px;
+    margin-bottom: 20px;
+}
+
+.host-text p {
+    font-size: 16px;
+    line-height: 24px;
+    color: #ffffff60;
+    max-width: 890px;
+    margin-bottom: 20px;
+}
+
+.host-img img {
+    max-width: 175px;
+    max-height: 175px;
+}
+
+.icons-round {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.round {
+    width: 40px;
+    height: 40px;
+    border: 1px solid #533C72;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 100%;
+}
+
+/* Feature section code end */
+/* footer section code start */
+
+.logo h1 {
+    color: white;
+    letter-spacing: 2px;
+    cursor: pointer;
+    font-size: 3.87rem;
+    margin-bottom: 32px;
+}
+
+.logo h1 span {
+    background: var(--logo-color);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+
+
+.footer-containe {
+    background: url(../assets/footer-bg.png);
+    background-position: center;
+    background-size: 100%;
+    background-repeat: no-repeat;
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.footer {
+    padding: 120px;
+}
+
+.footer-icon {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    align-content: center;
+    justify-items: center;
+    gap: 40px;
+    margin-bottom: 32px;
+}
+
+.spotify,
+.apple,
+.youtube,
+.twitter {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    text-wrap: nowrap;
+}
+
+.spotify,
+.apple,
+.youtube,
+.twitter>span,
+.footer-text {
+    font-weight: 500;
+    color: #ffffff60;
+}
+
+
+/* footer section code end */
+
+/* resposive design code start */
 @media (max-width: 576px) {
 
     /* navigation bar code start */
@@ -109,7 +298,82 @@ hr {
 
     /* navigation bar code end  */
 
+    /* feature section code start */
+    .card-container,
+    .host {
+        margin-left: 1.25em;
+        margin-right: 1.25em;
+    }
+
+    .card-container {
+        grid-template-columns: repeat(1, 1fr);
+
+    }
+
+    .card-text,
+    .host-card {
+        max-width: 100%;
+    }
+
+    .card-text h6 {
+        font-size: 20px;
+    }
+
+    .heading h1 {
+        font-size: 32px;
+    }
+
+    .host .host-card {
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        text-align: center;
+    }
+
+    .host-text h3 {
+        font-size: 24px;
+    }
+
+    .host-img img {
+        max-width: 150px;
+        max-height: 150px;
+        margin-bottom: 16px;
+    }
+
+    .icons-round {
+        justify-content: center;
+    }
+
+
+    /* feature section code end */
+    /* footer section code start */
+    .footer-icon {
+        grid-template-columns: repeat(2, 1fr);
+        margin-bottom: 14px;
+        gap: 10px;
+    }
+
+    .logo h1 {
+        font-size: 1.93rem;
+        margin-bottom: 18px;
+    }
+
+    .footer-containe {
+        background: url(../assets/footer-bg.png);
+        background-position: center;
+        background-size: 100%;
+        background-repeat: no-repeat;
+    }
+
+
+    .footer {
+        padding: 20px;
+    }
 }
+
+/* footer section code end */
+
+
 
 /* Medium devices (576px – 992px) */
 @media (min-width: 577px) and (max-width: 992px) {
@@ -119,8 +383,65 @@ hr {
         display: none;
     }
 
+
     /* navigation bar code end  */
+    /* feature section code start */
+    .card-container,
+    .host {
+        margin-left: 2em;
+        margin-right: 2em;
+    }
+
+    .card-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .card-text {
+        max-width: 100%;
+    }
+
+    .card-text h6 {
+        font-size: 20px;
+    }
+
+    .heading h1 {
+        font-size: 44px;
+    }
+
+    .host-text h3 {
+        font-size: 28px;
+    }
+
+
+    /* feature section code end */
+    /* footer section code start */
+
+    .footer-icon {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 16px;
+        margin-bottom: 18px;
+    }
+
+    .logo h1 {
+        font-size: 2.90rem;
+        margin-bottom: 24px;
+    }
+
+    .footer-containe {
+        background: url(../assets/footer-bg.png);
+        background-position: center;
+        background-size: 100%;
+        background-repeat: no-repeat;
+    }
+
+    .footer {
+        padding: 20px;
+    }
 }
+
+
+
+/* footer section code end */
 
 /* Large devices (> 992px) */
 @media (min-width: 993px) {}
