@@ -95,6 +95,60 @@ hr {
 
 /* navigation bar code end */
 
+/* about section code start */
+.about {
+    text-align: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.about-text {
+    max-width: 800px;
+}
+
+.about-text h1 {
+    font-size: 3rem;
+    font-weight: 700;
+    margin-bottom: 1.25em;
+}
+
+.about-text p {
+    font-weight: 400;
+    line-height: 25px;
+    color: #FFFFFF80;
+    margin-bottom: 5em;
+}
+
+.about-grid {
+    margin-top: 5em;
+}
+
+.con {
+    text-align: center;
+}
+
+.con h1 {
+    font-size: 3rem;
+    font-weight: 900;
+    color: #00FF88;
+    margin-bottom: 10px;
+}
+
+.con p {
+    font-weight: 400;
+    line-height: 20px;
+    color: #FFFFFF80;
+    text-transform: uppercase;
+}
+
+.grid-con {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    align-items: center;
+}
+
+/* about section code end */
 /* Feature section code start */
 .heading h1 {
     font-size: 48px;
@@ -229,7 +283,7 @@ hr {
 
 
 .footer-containe {
-    background: url(./assets/footer-bg.png);
+    background: url("./assets/footer-bg.png");
     background-position: center;
     background-size: 100%;
     background-repeat: no-repeat;
@@ -282,11 +336,16 @@ hr {
         display: block;
     }
 
+    /* sheard code start */
     .nav-container,
-    .about-container {
+    .about-container,
+    .card-container,
+    .host {
         margin-left: 1.25em;
         margin-right: 1.25em;
     }
+
+    /* sheard code end */
 
     .btn button {
         display: none;
@@ -297,14 +356,27 @@ hr {
     }
 
     /* navigation bar code end  */
-
-    /* feature section code start */
-    .card-container,
-    .host {
-        margin-left: 1.25em;
-        margin-right: 1.25em;
+    /* about section code start */
+    .about-text h1 {
+        margin-bottom: 16px;
     }
 
+    .about-text p {
+        margin-bottom: 2.5em;
+        text-align: justify;
+    }
+
+    .about-grid {
+        margin-top: 2.5em;
+    }
+
+    .grid-con {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 40px;
+    }
+
+    /* about section code end */
+    /* feature section code start */
     .card-container {
         grid-template-columns: repeat(1, 1fr);
 
@@ -358,14 +430,6 @@ hr {
         margin-bottom: 18px;
     }
 
-    .footer-containe {
-        background: url(./assets/footer-bg.png);
-        background-position: center;
-        background-size: 100%;
-        background-repeat: no-repeat;
-    }
-
-
     .footer {
         padding: 20px;
     }
@@ -385,6 +449,21 @@ hr {
 
 
     /* navigation bar code end  */
+    /* about section code start */
+    .about-text p {
+        margin-bottom: 3em;
+    }
+
+    .about-grid {
+        margin-top: 3em;
+    }
+
+    .grid-con {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 40px;
+    }
+
+    /* about section code end */
     /* feature section code start */
     .card-container,
     .host {
@@ -427,12 +506,6 @@ hr {
         margin-bottom: 24px;
     }
 
-    .footer-containe {
-        background: url(./assets/footer-bg.png);
-        background-position: center;
-        background-size: 100%;
-        background-repeat: no-repeat;
-    }
 
     .footer {
         padding: 20px;
