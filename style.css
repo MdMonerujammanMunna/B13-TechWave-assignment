@@ -229,7 +229,7 @@ hr {
 
 
 .footer-containe {
-    background: url(../assets/footer-bg.png);
+    background: url(./assets/footer-bg.png);
     background-position: center;
     background-size: 100%;
     background-repeat: no-repeat;
@@ -359,7 +359,7 @@ hr {
     }
 
     .footer-containe {
-        background: url(../assets/footer-bg.png);
+        background: url(./assets/footer-bg.png);
         background-position: center;
         background-size: 100%;
         background-repeat: no-repeat;
@@ -428,7 +428,7 @@ hr {
     }
 
     .footer-containe {
-        background: url(../assets/footer-bg.png);
+        background: url(./assets/footer-bg.png);
         background-position: center;
         background-size: 100%;
         background-repeat: no-repeat;
