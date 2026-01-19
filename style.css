@@ -22,7 +22,8 @@ body {
 }
 
 .card-container,
-.host {
+.host,
+.all {
     margin-left: 6.25em;
     margin-right: 6.25em;
 }
@@ -149,6 +150,190 @@ hr {
 }
 
 /* about section code end */
+
+/* Sheard code end */
+/* choose code start */
+.audio,
+.device,
+.location,
+.interviews,
+.resources {
+    background-color: #35116560
+}
+
+.all {
+    display: grid;
+    grid-template-columns: repeat(6, 190px);
+    grid-template-rows: repeat(6, 115px);
+    gap: 30px;
+}
+
+.choose-container {
+    background-color: #230E3D;
+    padding: 120px;
+}
+
+.heading-choose h1 {
+    font-size: 48px;
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.choose {
+    display: flex;
+    align-content: center;
+    justify-content: center;
+
+}
+
+/* audio start */
+.audio {
+    grid-column: span 2;
+    grid-row: span 4;
+    padding: 40px;
+    border-radius: 40px;
+    display: flex;
+    align-items: center;
+}
+
+
+.audio-text img {
+    /* width: 50px;
+    height: 50px; */
+    margin-bottom: 21px;
+}
+
+.audio-text h5 {
+    font-size: 24px;
+    /* font-weight: bold; */
+    margin-bottom: 16px;
+}
+
+.audio-text p {
+    line-height: 24px;
+    color: #ffffff60;
+}
+
+/* audio end */
+/* decice start */
+
+.device {
+    grid-column: span 4;
+    grid-row: span 2;
+    padding: 40px;
+    border-radius: 40px;
+    display: flex;
+    align-items: center;
+}
+
+.device-text img {
+    /* width: 40px;
+    height: 55px; */
+    margin-bottom: 19px;
+}
+
+.device-text h5 {
+    font-size: 24px;
+    /* font-weight: bold; */
+    margin-bottom: 16px;
+}
+
+.device-text p {
+    line-height: 24px;
+    color: #ffffff60;
+}
+
+/* decice end */
+/* loctaion start  */
+.location {
+    grid-column: span 4;
+    grid-row: span 2;
+    padding: 40px;
+    border-radius: 40px;
+    display: flex;
+    align-items: center;
+}
+
+.location-text img {
+    /* width: 60px;
+    height: 60px; */
+    margin-bottom: 19px;
+}
+
+.location-text h5 {
+    font-size: 24px;
+    /* font-weight: bold; */
+    margin-bottom: 16px;
+}
+
+.location-text p {
+    line-height: 24px;
+    color: #ffffff60;
+}
+
+/* loctaion end  */
+
+
+/* interviews start */
+
+.interviews {
+    grid-column: span 4;
+    grid-row: span 2;
+    padding: 40px;
+    border-radius: 40px;
+    display: flex;
+    align-items: center;
+}
+
+.interviews-text img {
+    /* width: 60px;
+    height: 60px; */
+    margin-bottom: 19px;
+}
+
+.interviews-text h5 {
+    font-size: 24px;
+    /* font-weight: bold; */
+    margin-bottom: 16px;
+}
+
+.interviews-text p {
+    line-height: 24px;
+    color: #ffffff60;
+}
+
+/* interviews end */
+
+/* resources start */
+
+.resources {
+    grid-column: span 2;
+    grid-row: span 2;
+    padding: 40px;
+    border-radius: 40px;
+    display: flex;
+    align-items: center;
+}
+
+.resources-text img {
+    /* width: 60px;
+    height: 60px; */
+    margin-bottom: 19px;
+}
+
+.resources-text h5 {
+    font-size: 24px;
+    /* font-weight: bold; */
+    margin-bottom: 16px;
+}
+
+.resources-text p {
+    line-height: 24px;
+    color: #ffffff60;
+}
+
+/* interviews end */
+/* choose code end */
 /* Feature section code start */
 .heading h1 {
     font-size: 48px;
@@ -376,6 +561,40 @@ hr {
     }
 
     /* about section code end */
+    /* choose code start */
+    .all {
+        margin-left: 1.25em;
+        margin-right: 1.25em;
+    }
+
+    .all .about-text h5 {
+        font-size: 22px;
+    }
+
+    .all {
+        display: grid;
+        grid-template-columns: repeat(1, 1fr);
+        grid-template-rows: repeat(1, 1fr);
+        gap: 30px 0;
+    }
+
+    .choose-container {
+        padding: 0px;
+    }
+
+    .heading-choose h1 {
+        padding-top: 40px;
+    }
+
+    .audio,
+    .device,
+    .location,
+    .interviews,
+    .resources {
+        padding: 24
+    }
+
+    /* choose code end */
     /* feature section code start */
     .card-container {
         grid-template-columns: repeat(1, 1fr);
@@ -464,6 +683,32 @@ hr {
     }
 
     /* about section code end */
+    /* choose code start */
+    .all {
+        display: grid;
+        grid-template-columns: repeat(1, 1fr);
+        grid-template-rows: repeat(1, 1fr);
+        gap: 30px 0;
+    }
+
+    .all {
+        margin-left: 3.125em;
+        margin-right: 3.125em
+    }
+
+    .choose-container {
+        padding: 30px;
+    }
+
+    .audio,
+    .device,
+    .location,
+    .interviews,
+    .resources {
+        padding: 32px
+    }
+
+    /* choose code end */
     /* feature section code start */
     .card-container,
     .host {
